@@ -1,0 +1,28 @@
+# .gitignore for NexShop project
+# -----------------------------------------------
+
+# ---- Node / Client ----
+client/node_modules/
+client/dist/
+client/.vite/
+
+# ---- Maven / Server ----
+server/target/
+server/.mvn/wrapper/maven-wrapper.jar
+server/*.log
+
+# ---- Portable Node (downloaded by setup_env.ps1) ----
+node/
+
+# ---- Environment / Secrets ----
+server/.env
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE Files ----
+.vscode/
+.idea/
+*.iml
